@@ -130,8 +130,9 @@ Este laboratório foi uma jornada completa de administração de infraestrutura:
 * **Autonomia em CLI:** Provei que, mesmo sem ser um especialista em Linux, consigo utilizar a linha de comando para resolver problemas complexos de infraestrutura e sistemas de arquivos.
 * **Continuidade de Negócio:** Entendi na prática como os Snapshots reduzem o tempo de inatividade em casos de falhas.
 * **Boas Práticas:** Reforcei a importância de separar o Sistema Operacional dos dados do usuário, facilitando manutenções e upgrades.
-
 ---
+> **Nota técnica:** Por se tratar de um ambiente de laboratório temporário e controlado (SandBox), as informações sensíveis e IDs de recursos visíveis nas capturas de tela não foram mascarados, uma vez que todos os recursos foram encerrados imediatamente após a conclusão do desafio.
+> 
 **Documentado por Thiago Barbosa Carneiro**
 *IT Support Technician | Cloud Computing Student*
 
